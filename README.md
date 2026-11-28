@@ -8,6 +8,8 @@ Jogo de perguntas e respostas sobre o **Clube de Regatas do Flamengo**, feito em
 
 **Trilha:** Trilha Mobile
 
+**ATENÇÃO: SE O QUIZ NÃO RODAR, APAGUE O ARQUIVO DENTRO DA PASTA /TEST E RODE NOVAMENTE**
+
 ## 🎮 Sobre o quiz
 
 O tema escolhido foi o **Flamengo**. O quiz tem **8 perguntas** sobre a história do clube: fundação, ídolos, títulos e curiosidades. Cada pergunta tem quatro alternativas (A, B, C e D), e só uma está correta.
