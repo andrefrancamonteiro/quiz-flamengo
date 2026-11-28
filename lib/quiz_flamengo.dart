@@ -37,3 +37,18 @@ String textoCorreto(Pergunta pergunta) {
   int indice = letras.indexOf(pergunta.correta);
   return '${pergunta.correta}) ${pergunta.alternativas[indice]}';
 }
+
+String lerResposta() {
+  while (true) {
+    stdout.write('Sua resposta: ');
+    String resposta = (stdin.readLineSync() ?? '').trim().toUpperCase();
+    if (letras.contains(resposta)) {
+      return resposta;
+    }
+    if (resposta.isEmpty) {
+      print('Você não respondeu! Digite A, B, C ou D.');
+    } else {
+      print('"$resposta" não é uma alternativa válida. Digite A, B, C ou D.');
+    }
+  }
+}
