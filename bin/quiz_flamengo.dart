@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:quiz_flamengo/perguntas.dart';
 import 'package:quiz_flamengo/quiz_flamengo.dart';
 
@@ -12,8 +10,7 @@ void main() {
     Pergunta pergunta = perguntas[i];
     mostrarPergunta(i + 1, perguntas.length, pergunta);
 
-    stdout.write('Sua resposta: ');
-    String resposta = (stdin.readLineSync() ?? '').trim().toUpperCase();
+    String resposta = lerResposta();
 
     if (resposta == pergunta.correta) {
       print('✅ Golaço, $nome! Resposta certa!');
