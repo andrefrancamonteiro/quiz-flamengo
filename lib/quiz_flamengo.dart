@@ -52,3 +52,16 @@ String lerResposta() {
     }
   }
 }
+
+String mensagemFinal(String nome, int acertos, int total) {
+  double percentual = acertos / total;
+  if (percentual == 1) {
+    return 'GABARITOU, $nome! Você é Flamengo até morrer! 🏆';
+  } else if (percentual >= 0.7) {
+    return 'Mandou bem, $nome! Torcedor raiz de arquibancada. 🔴⚫';
+  } else if (percentual >= 0.4) {
+    return 'Dá pra melhorar, $nome. Hora de rever uns jogos antigos!';
+  } else {
+    return 'Ih, $nome... tem certeza que é rubro-negro? 😅';
+  }
+}
