@@ -1,13 +1,11 @@
-/// Representa uma pergunta do quiz.
 class Pergunta {
   final String enunciado;
-  final List<String> alternativas; // sempre 4: A, B, C e D
-  final String correta; // letra da alternativa correta
+  final List<String> alternativas;
+  final String correta;
 
   const Pergunta(this.enunciado, this.alternativas, this.correta);
 }
 
-/// Lista com todas as perguntas do quiz.
 const List<Pergunta> perguntas = [
   Pergunta('Em que ano o Clube de Regatas do Flamengo foi fundado?', [
     '1911',
